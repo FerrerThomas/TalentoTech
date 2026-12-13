@@ -1,5 +1,6 @@
 # E-Commerce - Java Back-End - Talento Tech 
-**Proyecto:** Entrega Final  (API RESTful Spring Boot + MySQL + Frontend Web)
+**Proyecto:** Entrega Final  (API RESTful Spring Boot + MySQL + Frontend Web)  
+**Demo online:** [backend-java-tomasferrer.vercel.app](https://backend-java-tomasferrer.vercel.app/) *(solo frontend y documentación; la API requiere ejecutarse localmente)*
 
 ---
 
