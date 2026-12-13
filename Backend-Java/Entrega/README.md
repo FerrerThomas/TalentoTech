@@ -1,25 +1,9 @@
-# TechLab E-Commerce - Sibelius Coffee & Specialty Tea
-**Curso:** Java Back-End - Talento Tech / Buenos Aires Aprende  
-**Proyecto:** Entrega Final Obligatoria (API RESTful Spring Boot + MySQL + Frontend Web)
+# E-Commerce - Java Back-End - Talento Tech 
+**Proyecto:** Entrega Final  (API RESTful Spring Boot + MySQL + Frontend Web)
 
 ---
 
-## ☕ 1. Identidad de Marca y Temática del Proyecto
-
-* **Nombre del Proyecto:** **Sibelius Coffee & Specialty Tea** *(Plataforma de E-Commerce desarrollada para la startup TechLab)*.
-* **Descripción:** Tienda gourmet especializada en cafés de origen seleccionados (Colombia, Brasil Bourbon), blends aromáticos de té en hebras (Chai, Sencha), pastelería francesa artesanal y equipamiento barista.
-* **Paleta de Colores Gourmet:**
-  * **Café Tostado Intenso:** `#2B1810` / `#3D2314` (cabeceras, barras de navegación y textos contrastados)
-  * **Caramelo Dorado:** `#C67D3B` (botones de acción, badges y resaltados)
-  * **Verde Té Orgánico:** `#3D6349` (confirmaciones, badges de bebidas saludables)
-  * **Crema Vainilla:** `#FDFAF6` (fondo visual descansado y elegante)
-* **Textos y Contenido:** Descripciones persuasivas con notas de cata sensoriales, volumen en mililitros, temperatura de servicio, gramaje y fechas de vencimiento.
-
----
-
-## 📁 2. Estructura de Paquetes y Módulos
-
-El proyecto sigue la arquitectura por capas estándar en la industria (`com.techlab.*`):
+## 📁 1. Estructura de Paquetes y Módulos
 
 ```text
 Entrega/
@@ -32,9 +16,14 @@ Entrega/
 │   │   │           ├── TechLabApplication.java  # Clase principal Spring Boot
 │   │   │           ├── Main.java                # Punto de entrada secundario
 │   │   │           ├── config/
+<<<<<<< HEAD
 │   │   │           │   ├── CorsConfig.java      # Configuración global de CORS (Clase 14)
 │   │   │           │   ├── DataLoader.java      # Precarga de datos iniciales Sibelius
 │   │   │           │   └── OpenApiConfig.java   # Información de la documentación Swagger
+=======
+│   │   │           │   ├── CorsConfig.java      # Configuración global de CORS 
+│   │   │           │   └── DataLoader.java      # Precarga de datos iniciales Sibelius
+>>>>>>> 464adfc05889e28cb9f2113bea72f646e8c70ac8
 │   │   │           ├── controller/
 │   │   │           │   ├── ProductoController.java  # Endpoints CRUD de productos (/api/productos)
 │   │   │           │   ├── CategoriaController.java # Endpoints de categorías (/api/categorias)
@@ -85,12 +74,13 @@ Entrega/
 │   │           └── js/app.js                    # Consumo de la API REST, Carrito y DOM
 │   └── test/
 │       └── java/
-│           └── com/techlab/TechLabApplicationTests.java # Suite de pruebas automáticas Spring Boot
+│           └── com/techlab/TechLabApplicationTests.java # pruebas automáticas Spring Boot
 └── README.md
 ```
 
 ---
 
+<<<<<<< HEAD
 ## 🛠️ 3. Requerimientos Técnicos Cumplidos
 
 | Requisito de la Consigna | Implementación en el Proyecto |
@@ -124,6 +114,9 @@ a) Agregar Producto  b) Listar Productos  c) Buscar Producto por ID  d) Actualiz
 ---
 
 ## 📡 5. Endpoints de la API REST
+=======
+## 📡 2. Endpoints de la API REST
+>>>>>>> 464adfc05889e28cb9f2113bea72f646e8c70ac8
 
 ### Productos (`/api/productos`)
 * `GET /api/productos`: Lista todo el catálogo de productos con stock y categoría.
@@ -158,7 +151,7 @@ a) Agregar Producto  b) Listar Productos  c) Buscar Producto por ID  d) Actualiz
 
 ---
 
-## 🚀 6. Cómo Ejecutar el Proyecto
+## 🚀 3. Cómo Ejecutar el Proyecto
 
 ### Opción 1: Desde IntelliJ IDEA o Eclipse
 1. Abrir la carpeta `Entrega` como proyecto Maven existente.
