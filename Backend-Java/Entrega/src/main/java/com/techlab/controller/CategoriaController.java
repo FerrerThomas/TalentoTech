@@ -3,6 +3,7 @@ package com.techlab.controller;
 import com.techlab.entity.Categoria;
 import com.techlab.servicio.CategoriaService;
 import jakarta.validation.Valid;
+import io.swagger.v3.oas.annotations.tags.Tag;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
@@ -11,6 +12,7 @@ import org.springframework.web.bind.annotation.*;
 import java.util.List;
 
 @RestController
+@Tag(name = "Categorías", description = "Gestión de categorías del catálogo")
 @RequestMapping("/api/categorias")
 @CrossOrigin(origins = "*")
 public class CategoriaController {

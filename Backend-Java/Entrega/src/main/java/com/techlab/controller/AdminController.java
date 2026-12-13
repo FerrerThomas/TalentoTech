@@ -5,6 +5,7 @@ import com.techlab.productos.Producto;
 import com.techlab.servicio.PedidoService;
 import com.techlab.servicio.ProductoService;
 import com.techlab.servicio.UsuarioService;
+import io.swagger.v3.oas.annotations.tags.Tag;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
@@ -14,6 +15,7 @@ import java.util.List;
 import java.util.Map;
 
 @RestController
+@Tag(name = "Administración", description = "Alertas de stock mínimo, reposición e indicadores")
 @RequestMapping("/api/admin")
 @CrossOrigin(origins = "*")
 public class AdminController {

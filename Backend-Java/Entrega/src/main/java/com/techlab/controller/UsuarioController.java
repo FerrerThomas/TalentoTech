@@ -5,6 +5,7 @@ import com.techlab.pedidos.Pedido;
 import com.techlab.servicio.PedidoService;
 import com.techlab.servicio.UsuarioService;
 import jakarta.validation.Valid;
+import io.swagger.v3.oas.annotations.tags.Tag;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
@@ -13,6 +14,7 @@ import org.springframework.web.bind.annotation.*;
 import java.util.List;
 
 @RestController
+@Tag(name = "Usuarios", description = "Gestión de usuarios e historial de pedidos por usuario")
 @RequestMapping("/api/usuarios")
 @CrossOrigin(origins = "*")
 public class UsuarioController {

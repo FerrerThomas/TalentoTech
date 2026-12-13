@@ -5,6 +5,7 @@ import com.techlab.entity.EstadoPedido;
 import com.techlab.pedidos.Pedido;
 import com.techlab.servicio.PedidoService;
 import jakarta.validation.Valid;
+import io.swagger.v3.oas.annotations.tags.Tag;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
@@ -14,6 +15,7 @@ import java.util.Arrays;
 import java.util.List;
 
 @RestController
+@Tag(name = "Pedidos", description = "Creación de pedidos con validación de stock y gestión de estados")
 @RequestMapping("/api/pedidos")
 @CrossOrigin(origins = "*")
 public class PedidoController {

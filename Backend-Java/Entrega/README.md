@@ -33,7 +33,8 @@ Entrega/
 │   │   │           ├── Main.java                # Punto de entrada secundario
 │   │   │           ├── config/
 │   │   │           │   ├── CorsConfig.java      # Configuración global de CORS (Clase 14)
-│   │   │           │   └── DataLoader.java      # Precarga de datos iniciales Sibelius
+│   │   │           │   ├── DataLoader.java      # Precarga de datos iniciales Sibelius
+│   │   │           │   └── OpenApiConfig.java   # Información de la documentación Swagger
 │   │   │           ├── controller/
 │   │   │           │   ├── ProductoController.java  # Endpoints CRUD de productos (/api/productos)
 │   │   │           │   ├── CategoriaController.java # Endpoints de categorías (/api/categorias)
@@ -76,7 +77,10 @@ Entrega/
 │   │       ├── application.properties           # Conexión MySQL techlabdb y configuración JPA
 │   │       ├── application-h2.properties        # Perfil de prueba autónoma H2 sin requerir MySQL
 │   │       └── static/                          # FRONTEND WEB INTEGRADO (Template Adaptado)
-│   │           ├── index.html                   # Página web del e-commerce con Menú TechLab
+│   │           ├── index.html                   # Inicio de la API: endpoints, Swagger, tienda y GitHub
+│   │           ├── docs.html                    # Swagger UI estático (funciona sin servidor)
+│   │           ├── openapi.json                 # Especificación OpenAPI exportada (la lee docs.html)
+│   │           ├── tienda.html                  # Página web del e-commerce con Menú TechLab
 │   │           ├── css/styles.css               # Estilos temáticos de Sibelius Coffee
 │   │           └── js/app.js                    # Consumo de la API REST, Carrito y DOM
 │   └── test/
@@ -107,7 +111,7 @@ Entrega/
 
 ## 💻 4. Requisitos del Menú en el HTML
 
-La interfaz web en [`src/main/resources/static/index.html`](src/main/resources/static/index.html) posee de forma explícita el menú interactivo y la subsección requeridos:
+La interfaz web en [`src/main/resources/static/tienda.html`](src/main/resources/static/tienda.html) posee de forma explícita el menú interactivo y la subsección requeridos:
 
 ```text
 =================================== SISTEMA DE GESTIÓN - TECHLAB ==================================
@@ -180,7 +184,18 @@ a) Agregar Producto  b) Listar Productos  c) Buscar Producto por ID  d) Actualiz
    * Consola de la base H2: `http://localhost:8080/h2-console` (JDBC URL `jdbc:h2:mem:techlabdb`, usuario `sa`, sin contraseña).
 4. Navega a `src/main/java/com/techlab/TechLabApplication.java` (o `Main.java`), haz clic derecho y selecciona **Run 'TechLabApplication.main()'**.
 5. Abre tu navegador web en:
-   👉 **`http://localhost:8080/`**
+   * 👉 **`http://localhost:8080/`**: Inicio de la API (descripción, endpoints y accesos).
+   * 👉 **`http://localhost:8080/docs.html`**: Documentación Swagger (botón "Ver Documentación" del inicio).
+   * 👉 **`http://localhost:8080/swagger-ui.html`**: Swagger generado en vivo por springdoc a partir de los controllers.
+   * 👉 **`http://localhost:8080/tienda.html`**: Frontend de la tienda Sibelius que consume la API.
+
+#### Documentación estática (`docs.html` + `openapi.json`)
+`docs.html` muestra Swagger leyendo el archivo `openapi.json`, por lo que la documentación se puede ver
+aunque el servidor no esté corriendo (por ejemplo, si se publica solo la carpeta `static/`).
+Si se agregan o modifican endpoints, hay que regenerar ese archivo con la aplicación levantada:
+```bash
+curl http://localhost:8080/v3/api-docs -o src/main/resources/static/openapi.json
+```
 
 ---
 

@@ -4,6 +4,7 @@ import com.techlab.dto.ProductoDTO;
 import com.techlab.productos.Producto;
 import com.techlab.servicio.ProductoService;
 import jakarta.validation.Valid;
+import io.swagger.v3.oas.annotations.tags.Tag;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
@@ -12,6 +13,7 @@ import org.springframework.web.bind.annotation.*;
 import java.util.List;
 
 @RestController
+@Tag(name = "Productos", description = "Catálogo: alta, baja, modificación y búsqueda de productos")
 @RequestMapping("/api/productos")
 @CrossOrigin(origins = "*")
 public class ProductoController {
